@@ -17,6 +17,8 @@ Two results are reported:
 | File | What it is |
 |---|---|
 | `Henok Tadesse.ipynb` | The full workflow: data checks, training, validation, test evaluation, baselines and figures. Saved with all outputs. |
+| `Henok Tadesse - denoising.ipynb` | Bonus: the same model design trained to remove noise and to fill in missing pixels. Run it after the main notebook, whose saved model it loads. |
+| `denoising.pdf` | Bonus report: noise removal and missing pixels. |
 | `digits_autoencoder.csv` | The supplied dataset (must sit next to the notebook). |
 | `requirements.txt` | Pinned package versions. |
 | `report.pdf` | The report, three pages. |
