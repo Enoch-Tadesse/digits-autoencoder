@@ -1,0 +1,11 @@
+{
+  "reference_smallest_ids": [
+    5,
+    13
+  ],
+  "worst_2d_ids": [
+    1022,
+    161
+  ],
+  "worst_2d_model": "d = 2, early stopping, seed 42"
+}

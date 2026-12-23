@@ -1,0 +1,61 @@
+{
+  "hidden": 128,
+  "lr": 0.005,
+  "optimizer": "Adam",
+  "loss": "MSE",
+  "batch_size": 64,
+  "latent_dims": [
+    2,
+    8,
+    16
+  ],
+  "candidate": "P3",
+  "negative_slope": 0.01,
+  "lr_schedule": true,
+  "max_epochs": 300,
+  "patience": 20,
+  "lr_decay": {
+    "factor": 0.5,
+    "patience": 5
+  },
+  "main_seed": 42,
+  "final_seeds": [
+    42,
+    0,
+    1,
+    2,
+    3
+  ],
+  "selection": {
+    "candidates": {
+      "P0": {
+        "negative_slope": 0.0,
+        "lr_schedule": false
+      },
+      "P1": {
+        "negative_slope": 0.01,
+        "lr_schedule": false
+      },
+      "P2": {
+        "negative_slope": 0.0,
+        "lr_schedule": true
+      },
+      "P3": {
+        "negative_slope": 0.01,
+        "lr_schedule": true
+      }
+    },
+    "seeds": [
+      42,
+      0,
+      1
+    ],
+    "rule": "lowest mean best-validation MSE over d = 2, 8, 16 and the selection seeds; non-finite runs rejected; exact tie -> P0",
+    "mean_best_val_mse": {
+      "P0": 0.017712,
+      "P1": 0.017773,
+      "P2": 0.017691,
+      "P3": 0.017592
+    }
+  }
+}

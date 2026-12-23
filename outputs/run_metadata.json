@@ -1,0 +1,55 @@
+{
+  "environment": {
+    "python": "3.14.6",
+    "torch": "2.16.0+cpu",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "os": "Linux-7.0.0-56-generic-x86_64-with-glibc2.43",
+    "cpu": "x86_64"
+  },
+  "reproducibility": {
+    "seed": 42,
+    "torch_num_threads": 1,
+    "deterministic_algorithms": true
+  },
+  "checkpoint_sha256": {
+    "ae_d2.pt": "5d6d8bc4884119b8e225bbae3797bfbaa17c886f963c8ae5738c972da4c811ea",
+    "ae_d8.pt": "11ca900fd5ad66049db5dcfd92f510c3b65a059cbc2b827b976ec9beb3c9520a",
+    "ae_d16.pt": "d43b22a4827c34fc1419aa39e33e24ddd14f353aae62daeefd294d4bc39c27cb"
+  },
+  "frozen_config_sha256": "5fcc0305768123deb6de944f9362c6f68eb0400f07a9b93817fb9274ba41f1f5",
+  "extended_60_checkpoint_sha256": {
+    "ae_d2_60ep.pt": "74472d34c4c4a265fd1719362e7d77c706869055dafa72de5ce95d83a9c3fa4a",
+    "ae_d8_60ep.pt": "bddbb45db031aaaa856359d4c57110dbbc990957f4cd1d54316dcd0e5de7673e",
+    "ae_d16_60ep.pt": "a183fa50541fc9b535b3567c877b554676e770ce39dcda8af19f9cdb18659164"
+  },
+  "extended_90_checkpoint_sha256": {
+    "ae_d2_90ep.pt": "424cc312e41598294d3246c922e2afe0a54c86267c3a31e2a08a009bc7373745",
+    "ae_d8_90ep.pt": "c5530d9492befee4b35161372747a4983180ae3912db01e398a28c7d1c54c27f",
+    "ae_d16_90ep.pt": "92061c79a521191a35182c87f94c159caf3b2de4d505d78a82b7d95e0e10ba81"
+  },
+  "extended_150_checkpoint_sha256": {
+    "ae_d2_150ep.pt": "eb0d94925fd8a318b5de78d4f8ffce5966f981a1485c9e60dc2cddaed6ff0636",
+    "ae_d8_150ep.pt": "8118dd5e641cd63fe0a90bd4d4e8d39f4787add3b631ce64004e979f69ab946b",
+    "ae_d16_150ep.pt": "485ed37654213609055ed4e98661aa9a32529de8875869d4a4f4eaef43ea4aae"
+  },
+  "plateau_config_sha256": "0b4f50c43ed60f8c51f5a02ff8733ba92d01fc33aedc450a8a6803f434fb1e36",
+  "plateau_checkpoint_sha256": {
+    "ae_d2_seed42.pt": "99551beb295c2f4b2dec64ad25f723f286622f4ec71688d61dacb51211b0d0ae",
+    "ae_d8_seed42.pt": "e9b0e7c480a0a65c50fa6a96304ede9118818d15e0e9c8da4403ee1855a04936",
+    "ae_d16_seed42.pt": "8c36043764877e89275269433cdb59c7f6071a911755ac6d4facd7cec421dbb6",
+    "ae_d2_seed0.pt": "ffab5352ec191add1de1831e78fd57290f0b954b4c16955eaa212dd880d29356",
+    "ae_d8_seed0.pt": "d5cea24938dc74ee4d698d6d8702596a03d530a367e096530574c3f2ea36564e",
+    "ae_d16_seed0.pt": "dbfcebe8723dcdaebbdb6731e73488cd75901e7b1a5a900680abf4f0769eef74",
+    "ae_d2_seed1.pt": "9a8e8eaed0e026bceda7339dba125caaaf94152acb59f62f7a3ca0faee752815",
+    "ae_d8_seed1.pt": "bf1d3fce61a1f65db9a4e8395cf594dedb1981d15f195bc37aec54a2a016971d",
+    "ae_d16_seed1.pt": "c9ede5d4dc63870f8446920771cd068ce74adb67157186023e0cc8e9c7f0737c",
+    "ae_d2_seed2.pt": "47167011ab6bb2bec8e20e70f92ece13c38f4963160dea0980f37b1dff0dbae2",
+    "ae_d8_seed2.pt": "233e6eebc1a6557e593dbea0f6ea851fe2cc38acd0d2d4e2b664d28fc9308a15",
+    "ae_d16_seed2.pt": "852ad5c742121578762398ceb6caf8277238dc73cdf3782326f9a78a328db842",
+    "ae_d2_seed3.pt": "79bcdd6a3081c8101dbe1b71180b4b959be6270bf0dcf4bfc01268d566c2f972",
+    "ae_d8_seed3.pt": "59a66803f0373cc5b690d2ecca0d336203aa2baad6d0f94f362ad781d7fd8a79",
+    "ae_d16_seed3.pt": "283ff12702c15e8ce942a46979e36892e5441ccaf32760e5b61aee99768eaf2b"
+  }
+}
