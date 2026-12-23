@@ -22,6 +22,7 @@ Two results are reported:
 | `digits_autoencoder.csv` | The supplied dataset (must sit next to the notebook). |
 | `requirements.txt` | Pinned package versions. |
 | `report.pdf` | The report, three pages. |
+| `walkthrough/` | Presentation: approach, decisions and findings in 11 pages (PowerPoint and PDF). |
 | `outputs/` | Everything the notebook saves: metrics, checkpoints, figures and run metadata. |
 
 ## Setup
